@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#121212">
+<title>花開橋柱｜茶花 × 油桐花</title>
+<style>
+  body{margin:0;background:#121212;color:#ececec;font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}
+  #app{max-width:560px;margin:16px auto;padding:0 10px}
+  h1{font-size:22px;margin:0 0 4px}
+  .sub{font-size:13px;color:#9e9e9e;margin:0 0 12px;line-height:1.6}
+  /* !important: Pixi's autoDensity writes a fixed pixel width inline */
+  #app canvas{display:block;width:100% !important;height:auto !important;aspect-ratio:3/4;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,.6);touch-action:none;cursor:crosshair}
+  .bar{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .seg{display:inline-flex;border:1px solid #3a3a3a;border-radius:8px;overflow:hidden}
+  .seg button{border:0;border-radius:0}
+  button{font:inherit;font-size:15px;padding:8px 14px;border-radius:8px;border:1px solid #3a3a3a;background:#1e1e1e;color:inherit;cursor:pointer}
+  button:hover{background:#2a2a2a}
+  button[aria-pressed="true"]{background:#2b4a7a;color:#fff}
+  .cap{margin-top:12px;padding:12px 14px;border-radius:10px;background:#1b1b1b;border:1px solid #2a2a2a}
+  .cap b{display:block;font-size:16px;margin-bottom:4px}
+  .cap p{margin:0;font-size:14px;line-height:1.7;color:#cfcfcf}
+  .help{font-size:13px;color:#9e9e9e;margin-top:10px;line-height:1.6}
+  .credit{font-size:12px;color:#7a7a7a;margin-top:14px;line-height:1.6}
+  .credit a{color:#8fb4e8}
+</style>
+</head>
+<body>
+<div id="app">
+  <h1>花開橋柱｜茶花 × 油桐花</h1>
+  <p class="sub">用程式畫一根會開花的橋柱：正面是被風推著向上長的幾何花景，背面是藍染暈開的客家花布。</p>
+</div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
